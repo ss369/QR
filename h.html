@@ -140,7 +140,7 @@
         const plainTextBody = bodyLines.join("\n\n");
 
         const mailtoUrl = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailtoBody)}`;
-        const gmailWebUrl = `https://google.com{encodeURIComponent(email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(plainTextBody)}`;
+        const gmailWebUrl = "https://google.com" + encodeURIComponent(email) + "&su=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(plainTextBody);
 
         document.getElementById('emailDisplay').textContent = email;
         document.getElementById('retryMailBtn').href = mailtoUrl;
